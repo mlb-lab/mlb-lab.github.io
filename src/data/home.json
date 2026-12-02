@@ -33,7 +33,9 @@
     }
   ],
   "introduction": [
+    "MLB Lab (Machine Learning & Bioinformatics Lab), is led by Prof. Giltae Song at Pusan National University.", 
     "Our lab focuses on advancing artificial intelligence through machine learning, deep learning, and knowledge-driven reasoning. Our research spans multimodal AI for precision medicine, graph representation learning for biomedical discovery, large language models for drug discovery, and intelligent optimization for manufacturing.",
-    "By integrating heterogeneous data, developing innovative AI models, and exploring complex relationships, we aim to address real-world challenges and contribute to advances in healthcare, biotechnology, and industrial applications."
+    "By integrating heterogeneous data, developing innovative AI models, and exploring complex relationships, we aim to address real-world challenges and contribute to advances in healthcare, biotechnology, and industrial applications.",
+    "부산대학교 송길태 교수 MLB 연구실입니다."
   ]
 }

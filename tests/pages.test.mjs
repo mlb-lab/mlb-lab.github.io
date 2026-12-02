@@ -81,13 +81,12 @@ test('Home places the hero before About without preview notices or example label
   assert(!research.includes('class="preview-notice"') && !research.includes('class="example-label"'));
 });
 
-test('Home About renders its headline, two paragraphs, keyword tags and English navigation', () => {
+test('Home About renders its headline, all configured introduction paragraphs, keyword tags and English navigation', () => {
   const html = renderPage('/');
   const about = html.slice(html.indexOf('<section class="home-introduction"'), html.indexOf('<nav class="home-links"'));
   assert(about.includes(`id="about-title">${content.home.aboutHeadline}</h2>`));
   assert(about.includes(content.home.aboutLabel));
-  assert.equal(content.home.introduction.length, 2);
-  for (const paragraph of content.home.introduction) assert(about.includes(paragraph));
+  for (const paragraph of content.home.introduction) assert(about.includes(renderToStaticMarkup(createElement('p', null, paragraph))));
   for (const keyword of content.home.researchKeywords) assert(about.includes(`<li>${keyword}</li>`));
   assert(about.includes('href="/research/"') && about.includes('Explore Our Research'));
   const navigation = html.slice(html.indexOf('<nav class="home-links"'), html.indexOf('</nav>', html.indexOf('<nav class="home-links"')));
