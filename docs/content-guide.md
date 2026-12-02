@@ -149,7 +149,7 @@ body의 각 항목은 일반 문자열 문단 또는 서식 조각 배열입니�
 
 ## Home About 및 하단 메뉴 수정 위치
 
-`src/data/home.json`에서 aboutLabel은 작은 라벨, aboutHeadline은 큰 세리프 헤드라인, introduction은 오른쪽 문단 배열(현재 영문 2문단과 국문 1문단), researchKeywords는 태그 목록, researchLinkLabel은 Research 링크 문구입니다. 첫 영문 문단은 MLB Lab의 정식 이름·Song's Lab이라는 별칭·연구책임자·소속 대학을 소개하는 문장 뒤에 기존 연구 설명을 이어 붙입니다. 두 번째 영문 문단은 유지하고, 세 번째 국문 문단은 연구실·송길태 교수·부산대학교·주요 연구 분야를 짧게 설명합니다. 이 배열은 Home About의 보이는 본문과 빌드된 초기 HTML에 자동 반영되며, 다른 페이지의 소개나 Meta Description은 변경하지 않습니다. quickLinks의 각 항목은 `{ "pageId": "professor", "title": "People", "description": "Meet our professor and research team." }` 형식이며, 기존 Professor/Publications/News 이동 경로를 유지합니다. Hero는 별도 hero 객체에서 관리합니다.
+`src/data/home.json`에서 aboutLabel은 작은 라벨, aboutHeadline은 큰 세리프 헤드라인, introduction은 오른쪽 소개 문단 배열, researchKeywords는 태그 목록, researchLinkLabel은 Research 링크 문구입니다. introduction의 각 문자열은 입력한 순서대로 한 문단으로 표시됩니다. 문단 수는 고정하지 않으며, 비어 있지 않은 문자열을 최소 1개 입력합니다. 확인된 연구실 이름·연구책임자·소속 대학·연구 분야를 영문과 국문으로 자연스럽게 설명하고, 읽기 좋게 문단을 추가하거나 나눌 수 있습니다. 이 배열은 Home About의 보이는 본문과 빌드된 초기 HTML에 자동 반영되며, 다른 페이지의 소개나 Meta Description은 변경하지 않습니다. quickLinks의 각 항목은 `{ "pageId": "professor", "title": "People", "description": "Meet our professor and research team." }` 형식이며, 기존 Professor/Publications/News 이동 경로를 유지합니다. Hero는 별도 hero 객체에서 관리합니다.
 
 `src/styles/global.css`의 home-about-label, home-about-heading h2, home-introduction .prose, home-research-tags, home-links에서 크기·간격을 조절합니다. 본문은 산세리프 변수 --font-sans, 헤드라인은 기존 세리프 변수 --font-body를 사용합니다. 이 타이포그래피 변경은 Home About과 하단 메뉴에만 적용합니다. 하단 메뉴는 PC·태블릿 3열, 600px 이하 1열이며 작은 화면에서는 설명을 자연스럽게 줄바꿈합니다. 키보드 포커스에도 배경 효과를 표시하며, 움직임 줄이기 설정에서는 기존 공통 규칙으로 transition을 끕니다.
 
